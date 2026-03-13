@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Workout Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Gym Workout Tracker</h1>
+    <p class="subtitle">Administra tus ejercicios y rutinas</p>
+
+    <form id="workout-form" class="form">
+      <input type="hidden" id="exercise-id" />
+
+      <input type="text" id="name" placeholder="Nombre del ejercicio" required />
+
+      <select id="muscle" required>
+        <option value="">Selecciona grupo muscular</option>
+        <option value="Pecho">Pecho</option>
+        <option value="Espalda">Espalda</option>
+        <option value="Piernas">Piernas</option>
+        <option value="Hombros">Hombros</option>
+        <option value="Bíceps">Bíceps</option>
+        <option value="Tríceps">Tríceps</option>
+        <option value="Antebrazo">Antebrazo</option>
+      </select>
+
+      <input type="number" id="sets" placeholder="Series" required />
+      <input type="number" id="reps" placeholder="Repeticiones" required />
+      <input type="number" id="weight" placeholder="Peso (kg)" required />
+
+      <button type="submit">Guardar ejercicio</button>
+    </form>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Buscar ejercicio..." />
+
+      <select id="filter-muscle">
+        <option value="Todos">Todos los músculos</option>
+        <option value="Pecho">Pecho</option>
+        <option value="Espalda">Espalda</option>
+        <option value="Piernas">Piernas</option>
+        <option value="Hombros">Hombros</option>
+        <option value="Bíceps">Bíceps</option>
+        <option value="Tríceps">Tríceps</option>
+        <option value="Antebrazo">Antebrazo</option>
+      </select>
+    </div>
+
+    <div id="exercise-list" class="exercise-list"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
